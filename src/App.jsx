@@ -38,18 +38,18 @@ export default function App() {
   };
 
   return (
-    <div className="max-w-md mx-auto mt-10">
+    <div className="max-w-md mx-auto mt-10 border p-10 rounded">
       <h1 className="text-2xl font-bold text-center mb-4">Todo List App</h1>
       <div className="flex items-center gap-2 mb-4">
         <input
           value={input}
-          className="border border-gray-300 p-2 rounded h-10 w-full font-mono font-bold"
+          className="border border-gray-300 p-2 rounded h-10 w-full font-custom medium"
           type="text"
           placeholder="Agregar nueva tarea"
           onChange={(e) => setInput(e.target.value)}
         />
         <button
-          className="bg-blue-500 text-white px-4 py-2 rounded text-lg"
+          className="bg-pink-300 text-white px-4 py-2 rounded text-lg"
           onClick={agregarTarea}
         >
           Agregar

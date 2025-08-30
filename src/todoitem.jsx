@@ -24,7 +24,7 @@ export default function TodoItem({ tarea, toggleComplete, eliminarTarea, editarT
           <span
             className={
               tarea.completed
-                ? 'line-through text-gray-400'
+                ? 'line-through text-pink-400'
                 : 'text-black'
             }
           >
@@ -34,31 +34,31 @@ export default function TodoItem({ tarea, toggleComplete, eliminarTarea, editarT
       </div>
       <div className="flex items-center gap-2">
         <input
-          className="form-checkbox h-5 w-5 text-blue-600"
+          className="form-checkbox h-5 w-5 text-pink-300"
           type="checkbox"
           checked={tarea.completed}
           onChange={() => toggleComplete(tarea.id)}
         />
         {modoEdicion ? (
           <button
-            className="text-green-600 text-sm font-semibold"
+            className="text-green-600 text-sm font-semibold border bg-green-300"
             onClick={guardarEdicion}
           >
-            Guardar
+            ✔
           </button>
         ) : (
           <button
-            className="text-yellow-600 text-sm font-semibold"
+            className="text-yellow-600 text-sm font-semibold bg-yellow-200 border"
             onClick={() => setModoEdicion(true)}
           >
-            Editar
+            ✏
           </button>
         )}
         <button
-          className="text-red-600 text-sm font-semibold"
+          className="text-red-600 text-sm font-semibold border bg-red-200"
           onClick={() => eliminarTarea(tarea.id)}
         >
-          Eliminar
+          ❌
         </button>
       </div>
     </div>
